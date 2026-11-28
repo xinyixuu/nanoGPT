@@ -1,0 +1,20 @@
+Original experiment: cjk_ipa_charbpe (completed 2026-08-20).
+Original checkout base, inferred from Git reflog: cf4472bae1c4de5dfc79b439f2033e80abe7434a
+Repository: https://github.com/xinyixuu/nanoGPT
+
+The original run did not record its commit in the training log or a complete
+working-tree snapshot. Git reflog shows this base was checked out from August 13
+until October 6; local experiment scripts/modifications existed. Therefore this
+hash is the historical base commit, not a complete immutable specification of
+the exact local code used in August.
+
+The training bundle includes a CURRENT local training code snapshot based on:
+8c02d808abca7c9485d0a213ef7f99a6d02959ad
+That current snapshot is not claimed to be the exact August working tree.
+
+Conversion and preparation commands were reconstructed from the archived August
+launcher with its defaults expanded. The original Python interpreter path is the
+archived launcher's default and is consistent with the environment paths in the
+log. These steps were not captured as a full shell trace. The original conversion
+temporary suffix is recorded in the log. All twelve train.py argument lists were
+validated against their verbatim CLI excerpts, ignoring terminal line wrapping.

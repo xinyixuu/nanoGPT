@@ -1,0 +1,2 @@
+# Preserve terminal-emitted trailing spaces in the verbatim historical excerpts.
+train_cli_log_excerpts.txt whitespace=-blank-at-eol

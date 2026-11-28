@@ -381,6 +381,12 @@ For the CJK char/char-BPE and char/byte-fallback experiments, cross-machine
 setup, metrics and retraining instructions, see
 [CJK tokenizer experiments](documentation/CJK_Tokenizer_Experiments.md).
 
+For the original twelve August 2026 char/char-BPE runs, use the
+[reproduction pipelines](reproducibility/cjk_20260820/README.md): download pinned
+pre-tokenized datasets directly, or download raw text and execute the archived
+conversion/preparation commands. Both routes preserve the original training
+arguments; the original commands, configurations and source hashes are included.
+
 TODO: Add links and descriptions to other Readme's and Demos.
 
 ## Normalization Options

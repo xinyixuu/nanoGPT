@@ -1,0 +1,197 @@
+# Verbatim CLI excerpts from logs/cjk_ipa_charbpe/all.nohup.log.
+# Original terminal wrapping (including breaks inside path components) is retained.
+
+# ja_original_char
+CLI: train.py --training_mode single --dataset cjk_ipa_charbpe/ja_original_char 
+--out_dir /home/xinyixu/token_exp/nanoGPT/out/cjk_ipa_charbpe/ja_original_char 
+--init_from scratch --max_iters 3500 --eval_interval 500 --eval_iters 50 
+--batch_size 64 --gradient_accumulation_steps 1 --block_size 256 --n_layer 6 
+--n_head 6 --n_embd 384 --dropout 0.0 --learning_rate 1e-3 --seed 1337 --device 
+cuda:0 --dtype bfloat16 --no-compile --always_save_checkpoint --tensorboard_log 
+--tensorboard_log_dir 
+/home/xinyixu/token_exp/nanoGPT/logs/cjk_ipa_charbpe/tensorboard 
+--tensorboard_run_name ja_original_char --csv_log --csv_dir 
+/home/xinyixu/token_exp/nanoGPT/logs/cjk_ipa_charbpe/csv --csv_name 
+ja_original_char --log_bits_per_byte --log_per_token_metrics 
+--per_token_metrics_dir 
+/home/xinyixu/token_exp/nanoGPT/out/cjk_ipa_charbpe/ja_original_char/per_token_m
+etrics
+
+# ja_original_char_bpe
+CLI: train.py --training_mode single --dataset 
+cjk_ipa_charbpe/ja_original_char_bpe --out_dir 
+/home/xinyixu/token_exp/nanoGPT/out/cjk_ipa_charbpe/ja_original_char_bpe 
+--init_from scratch --max_iters 3500 --eval_interval 500 --eval_iters 50 
+--batch_size 64 --gradient_accumulation_steps 1 --block_size 256 --n_layer 6 
+--n_head 6 --n_embd 384 --dropout 0.0 --learning_rate 1e-3 --seed 1337 --device 
+cuda:0 --dtype bfloat16 --no-compile --always_save_checkpoint --tensorboard_log 
+--tensorboard_log_dir 
+/home/xinyixu/token_exp/nanoGPT/logs/cjk_ipa_charbpe/tensorboard 
+--tensorboard_run_name ja_original_char_bpe --csv_log --csv_dir 
+/home/xinyixu/token_exp/nanoGPT/logs/cjk_ipa_charbpe/csv --csv_name 
+ja_original_char_bpe --log_bits_per_byte --log_per_token_metrics 
+--per_token_metrics_dir 
+/home/xinyixu/token_exp/nanoGPT/out/cjk_ipa_charbpe/ja_original_char_bpe/per_tok
+en_metrics
+
+# ja_ipa_char
+CLI: train.py --training_mode single --dataset cjk_ipa_charbpe/ja_ipa_char 
+--out_dir /home/xinyixu/token_exp/nanoGPT/out/cjk_ipa_charbpe/ja_ipa_char 
+--init_from scratch --max_iters 3500 --eval_interval 500 --eval_iters 50 
+--batch_size 64 --gradient_accumulation_steps 1 --block_size 256 --n_layer 6 
+--n_head 6 --n_embd 384 --dropout 0.0 --learning_rate 1e-3 --seed 1337 --device 
+cuda:0 --dtype bfloat16 --no-compile --always_save_checkpoint --tensorboard_log 
+--tensorboard_log_dir 
+/home/xinyixu/token_exp/nanoGPT/logs/cjk_ipa_charbpe/tensorboard 
+--tensorboard_run_name ja_ipa_char --csv_log --csv_dir 
+/home/xinyixu/token_exp/nanoGPT/logs/cjk_ipa_charbpe/csv --csv_name ja_ipa_char 
+--log_bits_per_byte --log_per_token_metrics --per_token_metrics_dir 
+/home/xinyixu/token_exp/nanoGPT/out/cjk_ipa_charbpe/ja_ipa_char/per_token_metric
+s
+
+# ja_ipa_char_bpe
+CLI: train.py --training_mode single --dataset cjk_ipa_charbpe/ja_ipa_char_bpe 
+--out_dir /home/xinyixu/token_exp/nanoGPT/out/cjk_ipa_charbpe/ja_ipa_char_bpe 
+--init_from scratch --max_iters 3500 --eval_interval 500 --eval_iters 50 
+--batch_size 64 --gradient_accumulation_steps 1 --block_size 256 --n_layer 6 
+--n_head 6 --n_embd 384 --dropout 0.0 --learning_rate 1e-3 --seed 1337 --device 
+cuda:0 --dtype bfloat16 --no-compile --always_save_checkpoint --tensorboard_log 
+--tensorboard_log_dir 
+/home/xinyixu/token_exp/nanoGPT/logs/cjk_ipa_charbpe/tensorboard 
+--tensorboard_run_name ja_ipa_char_bpe --csv_log --csv_dir 
+/home/xinyixu/token_exp/nanoGPT/logs/cjk_ipa_charbpe/csv --csv_name 
+ja_ipa_char_bpe --log_bits_per_byte --log_per_token_metrics 
+--per_token_metrics_dir 
+/home/xinyixu/token_exp/nanoGPT/out/cjk_ipa_charbpe/ja_ipa_char_bpe/per_token_me
+trics
+
+# ko_original_char
+CLI: train.py --training_mode single --dataset cjk_ipa_charbpe/ko_original_char 
+--out_dir /home/xinyixu/token_exp/nanoGPT/out/cjk_ipa_charbpe/ko_original_char 
+--init_from scratch --max_iters 3500 --eval_interval 500 --eval_iters 50 
+--batch_size 64 --gradient_accumulation_steps 1 --block_size 256 --n_layer 6 
+--n_head 6 --n_embd 384 --dropout 0.0 --learning_rate 1e-3 --seed 1337 --device 
+cuda:0 --dtype bfloat16 --no-compile --always_save_checkpoint --tensorboard_log 
+--tensorboard_log_dir 
+/home/xinyixu/token_exp/nanoGPT/logs/cjk_ipa_charbpe/tensorboard 
+--tensorboard_run_name ko_original_char --csv_log --csv_dir 
+/home/xinyixu/token_exp/nanoGPT/logs/cjk_ipa_charbpe/csv --csv_name 
+ko_original_char --log_bits_per_byte --log_per_token_metrics 
+--per_token_metrics_dir 
+/home/xinyixu/token_exp/nanoGPT/out/cjk_ipa_charbpe/ko_original_char/per_token_m
+etrics
+
+# ko_original_char_bpe
+CLI: train.py --training_mode single --dataset 
+cjk_ipa_charbpe/ko_original_char_bpe --out_dir 
+/home/xinyixu/token_exp/nanoGPT/out/cjk_ipa_charbpe/ko_original_char_bpe 
+--init_from scratch --max_iters 3500 --eval_interval 500 --eval_iters 50 
+--batch_size 64 --gradient_accumulation_steps 1 --block_size 256 --n_layer 6 
+--n_head 6 --n_embd 384 --dropout 0.0 --learning_rate 1e-3 --seed 1337 --device 
+cuda:0 --dtype bfloat16 --no-compile --always_save_checkpoint --tensorboard_log 
+--tensorboard_log_dir 
+/home/xinyixu/token_exp/nanoGPT/logs/cjk_ipa_charbpe/tensorboard 
+--tensorboard_run_name ko_original_char_bpe --csv_log --csv_dir 
+/home/xinyixu/token_exp/nanoGPT/logs/cjk_ipa_charbpe/csv --csv_name 
+ko_original_char_bpe --log_bits_per_byte --log_per_token_metrics 
+--per_token_metrics_dir 
+/home/xinyixu/token_exp/nanoGPT/out/cjk_ipa_charbpe/ko_original_char_bpe/per_tok
+en_metrics
+
+# ko_ipa_char
+CLI: train.py --training_mode single --dataset cjk_ipa_charbpe/ko_ipa_char 
+--out_dir /home/xinyixu/token_exp/nanoGPT/out/cjk_ipa_charbpe/ko_ipa_char 
+--init_from scratch --max_iters 3500 --eval_interval 500 --eval_iters 50 
+--batch_size 64 --gradient_accumulation_steps 1 --block_size 256 --n_layer 6 
+--n_head 6 --n_embd 384 --dropout 0.0 --learning_rate 1e-3 --seed 1337 --device 
+cuda:0 --dtype bfloat16 --no-compile --always_save_checkpoint --tensorboard_log 
+--tensorboard_log_dir 
+/home/xinyixu/token_exp/nanoGPT/logs/cjk_ipa_charbpe/tensorboard 
+--tensorboard_run_name ko_ipa_char --csv_log --csv_dir 
+/home/xinyixu/token_exp/nanoGPT/logs/cjk_ipa_charbpe/csv --csv_name ko_ipa_char 
+--log_bits_per_byte --log_per_token_metrics --per_token_metrics_dir 
+/home/xinyixu/token_exp/nanoGPT/out/cjk_ipa_charbpe/ko_ipa_char/per_token_metric
+s
+
+# ko_ipa_char_bpe
+CLI: train.py --training_mode single --dataset cjk_ipa_charbpe/ko_ipa_char_bpe 
+--out_dir /home/xinyixu/token_exp/nanoGPT/out/cjk_ipa_charbpe/ko_ipa_char_bpe 
+--init_from scratch --max_iters 3500 --eval_interval 500 --eval_iters 50 
+--batch_size 64 --gradient_accumulation_steps 1 --block_size 256 --n_layer 6 
+--n_head 6 --n_embd 384 --dropout 0.0 --learning_rate 1e-3 --seed 1337 --device 
+cuda:0 --dtype bfloat16 --no-compile --always_save_checkpoint --tensorboard_log 
+--tensorboard_log_dir 
+/home/xinyixu/token_exp/nanoGPT/logs/cjk_ipa_charbpe/tensorboard 
+--tensorboard_run_name ko_ipa_char_bpe --csv_log --csv_dir 
+/home/xinyixu/token_exp/nanoGPT/logs/cjk_ipa_charbpe/csv --csv_name 
+ko_ipa_char_bpe --log_bits_per_byte --log_per_token_metrics 
+--per_token_metrics_dir 
+/home/xinyixu/token_exp/nanoGPT/out/cjk_ipa_charbpe/ko_ipa_char_bpe/per_token_me
+trics
+
+# zh_cn_original_char
+CLI: train.py --training_mode single --dataset 
+cjk_ipa_charbpe/zh_cn_original_char --out_dir 
+/home/xinyixu/token_exp/nanoGPT/out/cjk_ipa_charbpe/zh_cn_original_char 
+--init_from scratch --max_iters 3500 --eval_interval 500 --eval_iters 50 
+--batch_size 64 --gradient_accumulation_steps 1 --block_size 256 --n_layer 6 
+--n_head 6 --n_embd 384 --dropout 0.0 --learning_rate 1e-3 --seed 1337 --device 
+cuda:0 --dtype bfloat16 --no-compile --always_save_checkpoint --tensorboard_log 
+--tensorboard_log_dir 
+/home/xinyixu/token_exp/nanoGPT/logs/cjk_ipa_charbpe/tensorboard 
+--tensorboard_run_name zh_cn_original_char --csv_log --csv_dir 
+/home/xinyixu/token_exp/nanoGPT/logs/cjk_ipa_charbpe/csv --csv_name 
+zh_cn_original_char --log_bits_per_byte --log_per_token_metrics 
+--per_token_metrics_dir 
+/home/xinyixu/token_exp/nanoGPT/out/cjk_ipa_charbpe/zh_cn_original_char/per_toke
+n_metrics
+
+# zh_cn_original_char_bpe
+CLI: train.py --training_mode single --dataset 
+cjk_ipa_charbpe/zh_cn_original_char_bpe --out_dir 
+/home/xinyixu/token_exp/nanoGPT/out/cjk_ipa_charbpe/zh_cn_original_char_bpe 
+--init_from scratch --max_iters 3500 --eval_interval 500 --eval_iters 50 
+--batch_size 64 --gradient_accumulation_steps 1 --block_size 256 --n_layer 6 
+--n_head 6 --n_embd 384 --dropout 0.0 --learning_rate 1e-3 --seed 1337 --device 
+cuda:0 --dtype bfloat16 --no-compile --always_save_checkpoint --tensorboard_log 
+--tensorboard_log_dir 
+/home/xinyixu/token_exp/nanoGPT/logs/cjk_ipa_charbpe/tensorboard 
+--tensorboard_run_name zh_cn_original_char_bpe --csv_log --csv_dir 
+/home/xinyixu/token_exp/nanoGPT/logs/cjk_ipa_charbpe/csv --csv_name 
+zh_cn_original_char_bpe --log_bits_per_byte --log_per_token_metrics 
+--per_token_metrics_dir 
+/home/xinyixu/token_exp/nanoGPT/out/cjk_ipa_charbpe/zh_cn_original_char_bpe/per_
+token_metrics
+
+# zh_cn_ipa_char
+CLI: train.py --training_mode single --dataset cjk_ipa_charbpe/zh_cn_ipa_char 
+--out_dir /home/xinyixu/token_exp/nanoGPT/out/cjk_ipa_charbpe/zh_cn_ipa_char 
+--init_from scratch --max_iters 3500 --eval_interval 500 --eval_iters 50 
+--batch_size 64 --gradient_accumulation_steps 1 --block_size 256 --n_layer 6 
+--n_head 6 --n_embd 384 --dropout 0.0 --learning_rate 1e-3 --seed 1337 --device 
+cuda:0 --dtype bfloat16 --no-compile --always_save_checkpoint --tensorboard_log 
+--tensorboard_log_dir 
+/home/xinyixu/token_exp/nanoGPT/logs/cjk_ipa_charbpe/tensorboard 
+--tensorboard_run_name zh_cn_ipa_char --csv_log --csv_dir 
+/home/xinyixu/token_exp/nanoGPT/logs/cjk_ipa_charbpe/csv --csv_name 
+zh_cn_ipa_char --log_bits_per_byte --log_per_token_metrics 
+--per_token_metrics_dir 
+/home/xinyixu/token_exp/nanoGPT/out/cjk_ipa_charbpe/zh_cn_ipa_char/per_token_met
+rics
+
+# zh_cn_ipa_char_bpe
+CLI: train.py --training_mode single --dataset 
+cjk_ipa_charbpe/zh_cn_ipa_char_bpe --out_dir 
+/home/xinyixu/token_exp/nanoGPT/out/cjk_ipa_charbpe/zh_cn_ipa_char_bpe 
+--init_from scratch --max_iters 3500 --eval_interval 500 --eval_iters 50 
+--batch_size 64 --gradient_accumulation_steps 1 --block_size 256 --n_layer 6 
+--n_head 6 --n_embd 384 --dropout 0.0 --learning_rate 1e-3 --seed 1337 --device 
+cuda:0 --dtype bfloat16 --no-compile --always_save_checkpoint --tensorboard_log 
+--tensorboard_log_dir 
+/home/xinyixu/token_exp/nanoGPT/logs/cjk_ipa_charbpe/tensorboard 
+--tensorboard_run_name zh_cn_ipa_char_bpe --csv_log --csv_dir 
+/home/xinyixu/token_exp/nanoGPT/logs/cjk_ipa_charbpe/csv --csv_name 
+zh_cn_ipa_char_bpe --log_bits_per_byte --log_per_token_metrics 
+--per_token_metrics_dir 
+/home/xinyixu/token_exp/nanoGPT/out/cjk_ipa_charbpe/zh_cn_ipa_char_bpe/per_token
+_metrics

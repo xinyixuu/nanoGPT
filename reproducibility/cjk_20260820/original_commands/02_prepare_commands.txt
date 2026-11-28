@@ -1,0 +1,137 @@
+# Original August 2026 experiment command record.
+# Original absolute paths and output directories are preserved.
+# Conversion/prepare commands are expanded from the archived original launcher.
+# Training arguments are additionally checked against all twelve recorded CLI lines.
+# These files are historical records; use the training bundle launcher for fresh reruns.
+
+# ja_original_char
+(
+  cd /home/xinyixu/token_exp/nanoGPT/data/cjk_ipa_charbpe/ja_original_char
+  /home/xinyixu/miniconda3/envs/openllm/bin/python3 /home/xinyixu/token_exp/nanoGPT/data/template/prepare.py \
+    --train_input /home/xinyixu/token_exp/nanoGPT/data/cjk_ipa_charbpe/_source/ja.train.original.txt \
+    --val_input /home/xinyixu/token_exp/nanoGPT/data/cjk_ipa_charbpe/_source/ja.val.original.txt \
+    --method char \
+    --track_token_counts
+)
+
+# ja_original_char_bpe
+(
+  cd /home/xinyixu/token_exp/nanoGPT/data/cjk_ipa_charbpe/ja_original_char_bpe
+  /home/xinyixu/miniconda3/envs/openllm/bin/python3 /home/xinyixu/token_exp/nanoGPT/data/template/prepare.py \
+    --train_input /home/xinyixu/token_exp/nanoGPT/data/cjk_ipa_charbpe/_source/ja.train.original.txt \
+    --val_input /home/xinyixu/token_exp/nanoGPT/data/cjk_ipa_charbpe/_source/ja.val.original.txt \
+    --method char_bpe \
+    --vocab_size 8192 \
+    --no-char_bpe_incomplete_coverage_uses_bpe \
+    --track_token_counts
+)
+
+# ja_ipa_char
+(
+  cd /home/xinyixu/token_exp/nanoGPT/data/cjk_ipa_charbpe/ja_ipa_char
+  /home/xinyixu/miniconda3/envs/openllm/bin/python3 /home/xinyixu/token_exp/nanoGPT/data/template/prepare.py \
+    --train_input /home/xinyixu/token_exp/nanoGPT/data/cjk_ipa_charbpe/_source/ja.train.ipa.txt \
+    --val_input /home/xinyixu/token_exp/nanoGPT/data/cjk_ipa_charbpe/_source/ja.val.ipa.txt \
+    --method char \
+    --track_token_counts
+)
+
+# ja_ipa_char_bpe
+(
+  cd /home/xinyixu/token_exp/nanoGPT/data/cjk_ipa_charbpe/ja_ipa_char_bpe
+  /home/xinyixu/miniconda3/envs/openllm/bin/python3 /home/xinyixu/token_exp/nanoGPT/data/template/prepare.py \
+    --train_input /home/xinyixu/token_exp/nanoGPT/data/cjk_ipa_charbpe/_source/ja.train.ipa.txt \
+    --val_input /home/xinyixu/token_exp/nanoGPT/data/cjk_ipa_charbpe/_source/ja.val.ipa.txt \
+    --method char_bpe \
+    --vocab_size 8192 \
+    --no-char_bpe_incomplete_coverage_uses_bpe \
+    --track_token_counts
+)
+
+# ko_original_char
+(
+  cd /home/xinyixu/token_exp/nanoGPT/data/cjk_ipa_charbpe/ko_original_char
+  /home/xinyixu/miniconda3/envs/openllm/bin/python3 /home/xinyixu/token_exp/nanoGPT/data/template/prepare.py \
+    --train_input /home/xinyixu/token_exp/nanoGPT/data/cjk_ipa_charbpe/_source/ko.train.original.txt \
+    --val_input /home/xinyixu/token_exp/nanoGPT/data/cjk_ipa_charbpe/_source/ko.val.original.txt \
+    --method char \
+    --track_token_counts
+)
+
+# ko_original_char_bpe
+(
+  cd /home/xinyixu/token_exp/nanoGPT/data/cjk_ipa_charbpe/ko_original_char_bpe
+  /home/xinyixu/miniconda3/envs/openllm/bin/python3 /home/xinyixu/token_exp/nanoGPT/data/template/prepare.py \
+    --train_input /home/xinyixu/token_exp/nanoGPT/data/cjk_ipa_charbpe/_source/ko.train.original.txt \
+    --val_input /home/xinyixu/token_exp/nanoGPT/data/cjk_ipa_charbpe/_source/ko.val.original.txt \
+    --method char_bpe \
+    --vocab_size 8192 \
+    --no-char_bpe_incomplete_coverage_uses_bpe \
+    --track_token_counts
+)
+
+# ko_ipa_char
+(
+  cd /home/xinyixu/token_exp/nanoGPT/data/cjk_ipa_charbpe/ko_ipa_char
+  /home/xinyixu/miniconda3/envs/openllm/bin/python3 /home/xinyixu/token_exp/nanoGPT/data/template/prepare.py \
+    --train_input /home/xinyixu/token_exp/nanoGPT/data/cjk_ipa_charbpe/_source/ko.train.ipa.txt \
+    --val_input /home/xinyixu/token_exp/nanoGPT/data/cjk_ipa_charbpe/_source/ko.val.ipa.txt \
+    --method char \
+    --track_token_counts
+)
+
+# ko_ipa_char_bpe
+(
+  cd /home/xinyixu/token_exp/nanoGPT/data/cjk_ipa_charbpe/ko_ipa_char_bpe
+  /home/xinyixu/miniconda3/envs/openllm/bin/python3 /home/xinyixu/token_exp/nanoGPT/data/template/prepare.py \
+    --train_input /home/xinyixu/token_exp/nanoGPT/data/cjk_ipa_charbpe/_source/ko.train.ipa.txt \
+    --val_input /home/xinyixu/token_exp/nanoGPT/data/cjk_ipa_charbpe/_source/ko.val.ipa.txt \
+    --method char_bpe \
+    --vocab_size 8192 \
+    --no-char_bpe_incomplete_coverage_uses_bpe \
+    --track_token_counts
+)
+
+# zh_cn_original_char
+(
+  cd /home/xinyixu/token_exp/nanoGPT/data/cjk_ipa_charbpe/zh_cn_original_char
+  /home/xinyixu/miniconda3/envs/openllm/bin/python3 /home/xinyixu/token_exp/nanoGPT/data/template/prepare.py \
+    --train_input /home/xinyixu/token_exp/nanoGPT/data/cjk_ipa_charbpe/_source/zh_cn.train.original.txt \
+    --val_input /home/xinyixu/token_exp/nanoGPT/data/cjk_ipa_charbpe/_source/zh_cn.val.original.txt \
+    --method char \
+    --track_token_counts
+)
+
+# zh_cn_original_char_bpe
+(
+  cd /home/xinyixu/token_exp/nanoGPT/data/cjk_ipa_charbpe/zh_cn_original_char_bpe
+  /home/xinyixu/miniconda3/envs/openllm/bin/python3 /home/xinyixu/token_exp/nanoGPT/data/template/prepare.py \
+    --train_input /home/xinyixu/token_exp/nanoGPT/data/cjk_ipa_charbpe/_source/zh_cn.train.original.txt \
+    --val_input /home/xinyixu/token_exp/nanoGPT/data/cjk_ipa_charbpe/_source/zh_cn.val.original.txt \
+    --method char_bpe \
+    --vocab_size 8192 \
+    --no-char_bpe_incomplete_coverage_uses_bpe \
+    --track_token_counts
+)
+
+# zh_cn_ipa_char
+(
+  cd /home/xinyixu/token_exp/nanoGPT/data/cjk_ipa_charbpe/zh_cn_ipa_char
+  /home/xinyixu/miniconda3/envs/openllm/bin/python3 /home/xinyixu/token_exp/nanoGPT/data/template/prepare.py \
+    --train_input /home/xinyixu/token_exp/nanoGPT/data/cjk_ipa_charbpe/_source/zh_cn.train.ipa.txt \
+    --val_input /home/xinyixu/token_exp/nanoGPT/data/cjk_ipa_charbpe/_source/zh_cn.val.ipa.txt \
+    --method char \
+    --track_token_counts
+)
+
+# zh_cn_ipa_char_bpe
+(
+  cd /home/xinyixu/token_exp/nanoGPT/data/cjk_ipa_charbpe/zh_cn_ipa_char_bpe
+  /home/xinyixu/miniconda3/envs/openllm/bin/python3 /home/xinyixu/token_exp/nanoGPT/data/template/prepare.py \
+    --train_input /home/xinyixu/token_exp/nanoGPT/data/cjk_ipa_charbpe/_source/zh_cn.train.ipa.txt \
+    --val_input /home/xinyixu/token_exp/nanoGPT/data/cjk_ipa_charbpe/_source/zh_cn.val.ipa.txt \
+    --method char_bpe \
+    --vocab_size 8192 \
+    --no-char_bpe_incomplete_coverage_uses_bpe \
+    --track_token_counts
+)

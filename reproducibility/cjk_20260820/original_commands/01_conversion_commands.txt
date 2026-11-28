@@ -1,0 +1,38 @@
+# Original August 2026 experiment command record.
+# Original absolute paths and output directories are preserved.
+# Conversion/prepare commands are expanded from the archived original launcher.
+# Training arguments are additionally checked against all twelve recorded CLI lines.
+# These files are historical records; use the training bundle launcher for fresh reruns.
+
+# Existing contiguous train/validation splits are the inputs.
+# Temporary suffix .tmp.959916 comes from the original converter stats log.
+
+# ja / train
+/home/xinyixu/miniconda3/envs/openllm/bin/python3 /home/xinyixu/token_exp/nanoGPT/data/template/utils/ja2ipa.py /home/xinyixu/token_exp/nanoGPT/data/cjk_ipa_charbpe/_source/ja.train.original.txt /home/xinyixu/token_exp/nanoGPT/data/cjk_ipa_charbpe/_source/ja.train.ipa.txt.tmp.959916 --text_output --text_no_sentence --text_field unspaced_ipa --stats_json /home/xinyixu/token_exp/nanoGPT/data/cjk_ipa_charbpe/_source/ja.train.ipa.stats.json.tmp.959916
+mv -f /home/xinyixu/token_exp/nanoGPT/data/cjk_ipa_charbpe/_source/ja.train.ipa.txt.tmp.959916 /home/xinyixu/token_exp/nanoGPT/data/cjk_ipa_charbpe/_source/ja.train.ipa.txt
+mv -f /home/xinyixu/token_exp/nanoGPT/data/cjk_ipa_charbpe/_source/ja.train.ipa.stats.json.tmp.959916 /home/xinyixu/token_exp/nanoGPT/data/cjk_ipa_charbpe/_source/ja.train.ipa.stats.json
+
+# ja / val
+/home/xinyixu/miniconda3/envs/openllm/bin/python3 /home/xinyixu/token_exp/nanoGPT/data/template/utils/ja2ipa.py /home/xinyixu/token_exp/nanoGPT/data/cjk_ipa_charbpe/_source/ja.val.original.txt /home/xinyixu/token_exp/nanoGPT/data/cjk_ipa_charbpe/_source/ja.val.ipa.txt.tmp.959916 --text_output --text_no_sentence --text_field unspaced_ipa --stats_json /home/xinyixu/token_exp/nanoGPT/data/cjk_ipa_charbpe/_source/ja.val.ipa.stats.json.tmp.959916
+mv -f /home/xinyixu/token_exp/nanoGPT/data/cjk_ipa_charbpe/_source/ja.val.ipa.txt.tmp.959916 /home/xinyixu/token_exp/nanoGPT/data/cjk_ipa_charbpe/_source/ja.val.ipa.txt
+mv -f /home/xinyixu/token_exp/nanoGPT/data/cjk_ipa_charbpe/_source/ja.val.ipa.stats.json.tmp.959916 /home/xinyixu/token_exp/nanoGPT/data/cjk_ipa_charbpe/_source/ja.val.ipa.stats.json
+
+# ko / train
+/home/xinyixu/miniconda3/envs/openllm/bin/python3 /home/xinyixu/token_exp/nanoGPT/data/template/utils/espeak2ipa.py /home/xinyixu/token_exp/nanoGPT/data/cjk_ipa_charbpe/_source/ko.train.original.txt --lang ko --mode text --output_file /home/xinyixu/token_exp/nanoGPT/data/cjk_ipa_charbpe/_source/ko.train.ipa.txt.tmp.959916 --no-wrapper --multithread --workers 32 --stats_json /home/xinyixu/token_exp/nanoGPT/data/cjk_ipa_charbpe/_source/ko.train.ipa.stats.json.tmp.959916
+mv -f /home/xinyixu/token_exp/nanoGPT/data/cjk_ipa_charbpe/_source/ko.train.ipa.txt.tmp.959916 /home/xinyixu/token_exp/nanoGPT/data/cjk_ipa_charbpe/_source/ko.train.ipa.txt
+mv -f /home/xinyixu/token_exp/nanoGPT/data/cjk_ipa_charbpe/_source/ko.train.ipa.stats.json.tmp.959916 /home/xinyixu/token_exp/nanoGPT/data/cjk_ipa_charbpe/_source/ko.train.ipa.stats.json
+
+# ko / val
+/home/xinyixu/miniconda3/envs/openllm/bin/python3 /home/xinyixu/token_exp/nanoGPT/data/template/utils/espeak2ipa.py /home/xinyixu/token_exp/nanoGPT/data/cjk_ipa_charbpe/_source/ko.val.original.txt --lang ko --mode text --output_file /home/xinyixu/token_exp/nanoGPT/data/cjk_ipa_charbpe/_source/ko.val.ipa.txt.tmp.959916 --no-wrapper --multithread --workers 32 --stats_json /home/xinyixu/token_exp/nanoGPT/data/cjk_ipa_charbpe/_source/ko.val.ipa.stats.json.tmp.959916
+mv -f /home/xinyixu/token_exp/nanoGPT/data/cjk_ipa_charbpe/_source/ko.val.ipa.txt.tmp.959916 /home/xinyixu/token_exp/nanoGPT/data/cjk_ipa_charbpe/_source/ko.val.ipa.txt
+mv -f /home/xinyixu/token_exp/nanoGPT/data/cjk_ipa_charbpe/_source/ko.val.ipa.stats.json.tmp.959916 /home/xinyixu/token_exp/nanoGPT/data/cjk_ipa_charbpe/_source/ko.val.ipa.stats.json
+
+# zh_cn / train
+/home/xinyixu/miniconda3/envs/openllm/bin/python3 /home/xinyixu/token_exp/nanoGPT/data/template/utils/zh_to_ipa.py /home/xinyixu/token_exp/nanoGPT/data/cjk_ipa_charbpe/_source/zh_cn.train.original.txt /home/xinyixu/token_exp/nanoGPT/data/cjk_ipa_charbpe/_source/zh_cn.train.ipa.txt.tmp.959916 --input_type text --no-wrapper --stats_json /home/xinyixu/token_exp/nanoGPT/data/cjk_ipa_charbpe/_source/zh_cn.train.ipa.stats.json.tmp.959916 2>&1 | tail -n 20
+mv -f /home/xinyixu/token_exp/nanoGPT/data/cjk_ipa_charbpe/_source/zh_cn.train.ipa.txt.tmp.959916 /home/xinyixu/token_exp/nanoGPT/data/cjk_ipa_charbpe/_source/zh_cn.train.ipa.txt
+mv -f /home/xinyixu/token_exp/nanoGPT/data/cjk_ipa_charbpe/_source/zh_cn.train.ipa.stats.json.tmp.959916 /home/xinyixu/token_exp/nanoGPT/data/cjk_ipa_charbpe/_source/zh_cn.train.ipa.stats.json
+
+# zh_cn / val
+/home/xinyixu/miniconda3/envs/openllm/bin/python3 /home/xinyixu/token_exp/nanoGPT/data/template/utils/zh_to_ipa.py /home/xinyixu/token_exp/nanoGPT/data/cjk_ipa_charbpe/_source/zh_cn.val.original.txt /home/xinyixu/token_exp/nanoGPT/data/cjk_ipa_charbpe/_source/zh_cn.val.ipa.txt.tmp.959916 --input_type text --no-wrapper --stats_json /home/xinyixu/token_exp/nanoGPT/data/cjk_ipa_charbpe/_source/zh_cn.val.ipa.stats.json.tmp.959916 2>&1 | tail -n 20
+mv -f /home/xinyixu/token_exp/nanoGPT/data/cjk_ipa_charbpe/_source/zh_cn.val.ipa.txt.tmp.959916 /home/xinyixu/token_exp/nanoGPT/data/cjk_ipa_charbpe/_source/zh_cn.val.ipa.txt
+mv -f /home/xinyixu/token_exp/nanoGPT/data/cjk_ipa_charbpe/_source/zh_cn.val.ipa.stats.json.tmp.959916 /home/xinyixu/token_exp/nanoGPT/data/cjk_ipa_charbpe/_source/zh_cn.val.ipa.stats.json
